@@ -1,0 +1,3 @@
+*.cbl linguist-language=COBOL linguist-detectable=true
+*.cpy linguist-language=COBOL linguist-detectable=true
+*.cob linguist-language=COBOL linguist-detectable=true
