@@ -345,3 +345,5 @@
                        FUNCTION TRIM(WS-OUT-7)
 
            END-EVALUATE.
+           
+      *    jjjjj
